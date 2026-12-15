@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rince Mohamed PM | Cloud & DevOps Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">&lt;RincePM /&gt;</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+      <nav id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Tech Stack</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience & Training</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="terminal-prompt">$ whoami</p>
+        <h1>Rince Mohamed PM</h1>
+        <h2 class="typing-wrapper">
+          <span id="typed-role"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-summary">
+          BCA (AI, Cloud Computing & DevOps) graduate building automated CI/CD pipelines, 
+          containerized Kubernetes workloads, and resilient cloud infrastructure.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a Computer Applications graduate specializing in Artificial Intelligence, Cloud Computing, 
+              and DevOps from Yenepoya Institute of Arts, Science, Commerce and Management, Mangalore. 
+              Currently, I am completing an intensive 6-month DevOps and Cloud Automation program at Zoople Technologies.
+            </p>
+            <p>
+              With a foundation in Python development, SQL databases, and Linux administration, I focus on 
+              bridging software development and operations through Infrastructure as Code, GitOps workflows, 
+              and DevSecOps best practices.
+            </p>
+          </div>
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">rince@devops:~</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="cmd">$ location</span><br />Malappuram, Kerala, India</p>
+              <p><span class="cmd">$ degree</span><br />BCA (AI, Cloud & DevOps) '26</p>
+              <p><span class="cmd">$ languages</span><br />English, Hindi, Malayalam (Native)</p>
+              <p><span class="cmd">$ status</span><br /><span class="status-badge">Open to Cloud/DevOps Roles</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Technical Arsenal</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Cloud & OS</h3>
+            <div class="tags">
+              <span>AWS</span>
+              <span>Azure (Fundamentals)</span>
+              <span>GCP (Fundamentals)</span>
+              <span>Linux (Ubuntu/CentOS)</span>
+              <span>Bash / Shell Scripting</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Containers & Orchestration</h3>
+            <div class="tags">
+              <span>Docker</span>
+              <span>Docker Compose</span>
+              <span>Kubernetes</span>
+              <span>Helm</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>CI/CD & GitOps</h3>
+            <div class="tags">
+              <span>Git & GitHub</span>
+              <span>GitHub Actions</span>
+              <span>Jenkins</span>
+              <span>GitLab CI/CD</span>
+              <span>ArgoCD</span>
+              <span>FluxCD</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>IaC & Config Management</h3>
+            <div class="tags">
+              <span>Terraform</span>
+              <span>Ansible</span>
+              <span>Pulumi</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Monitoring & DevSecOps</h3>
+            <div class="tags">
+              <span>Prometheus</span>
+              <span>Grafana</span>
+              <span>ELK / EFK Stack</span>
+              <span>Trivy</span>
+              <span>HashiCorp Vault</span>
+              <span>OPA</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Development & Databases</h3>
+            <div class="tags">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-badge">Capstone Project</div>
+            <h3>End-to-End Automated DevOps Pipeline</h3>
+            <p>
+              Architected a complete CI/CD and GitOps workflow automating build, security scanning, 
+              containerization, and Kubernetes cluster deployment with real-time observability.
+            </p>
+            <ul class="project-highlights">
+              <li>Automated CI pipelines using GitHub Actions & Jenkins with Docker image builds.</li>
+              <li>Integrated Trivy vulnerability scanning and HashiCorp Vault for secrets management.</li>
+              <li>Deployed via Helm & ArgoCD with Prometheus and Grafana monitoring dashboards.</li>
+            </ul>
+            <div class="tags">
+              <span>Kubernetes</span>
+              <span>Docker</span>
+              <span>ArgoCD</span>
+              <span>Jenkins</span>
+              <span>Prometheus</span>
+              <span>Trivy</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener">Source Code &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-badge">Internship Project</div>
+            <h3>Tele-Health Management System</h3>
+            <p>
+              Built a Python and SQL-backed healthcare management application supporting patient 
+              records, appointment scheduling, and structured CRUD operations.
+            </p>
+            <ul class="project-highlights">
+              <li>Designed normalized relational database schemas for patient and consultation data.</li>
+              <li>Implemented modular Python scripts for data validation, querying, and reporting.</li>
+              <li>Executed end-to-end testing and debugging across the application lifecycle.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Database Design</span>
+              <span>CRUD</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener">Source Code &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section id="experience" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Experience, Training & Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">2026 - Present</span>
+            <h3>DevOps and Cloud Automation (6-Month Program)</h3>
+            <h4>Zoople Technologies</h4>
+            <p>
+              Intensive hands-on training across Linux administration, AWS, Docker, Kubernetes, 
+              Terraform, Ansible, ArgoCD, Prometheus/Grafana, and DevSecOps security tooling.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Feb 2026 - May 2026</span>
+            <h3>Python Development Intern</h3>
+            <h4>Zaalima Developments</h4>
+            <p>
+              Developed a Tele-Health system using Python and SQL, applying relational database 
+              design, CRUD operations, scripting, and systematic debugging.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2023 - 2026</span>
+            <h3>BCA in Artificial Intelligence, Cloud Computing & DevOps</h3>
+            <h4>Yenepoya Institute of Arts, Science, Commerce and Management, Mangalore</h4>
+            <p>Graduated with a specialization in cloud architectures, AI fundamentals, and DevOps practices.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2021 - 2023</span>
+            <h3>Higher Secondary - Computer Science</h3>
+            <h4>NMHSS Thirunavaya, Tirur</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-subtitle">
+          Looking for a Cloud or DevOps Engineer intern/junior associate? Feel free to reach out.
+        </p>
+        <div class="contact-cards">
+          <div class="contact-item">
+            <strong>Email</strong>
+            <a href="mailto:rincemohammedpm@gmail.com">rincemohammedpm@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <strong>Phone</strong>
+            <a href="tel:+918590816010">+91 8590816010</a>
+          </div>
+          <div class="contact-item">
+            <strong>Location</strong>
+            <span>Malappuram, Kerala</span>
+          </div>
+        </div>
+        <button id="copy-email-btn" class="btn btn-primary">Copy Email Address</button>
+        <span id="copy-feedback" class="copy-feedback"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Rince Mohamed PM. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
